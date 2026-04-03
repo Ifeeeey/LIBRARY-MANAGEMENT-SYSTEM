@@ -1,0 +1,408 @@
+{
+  "info": {
+    "_postman_id": "6c2fa72b-268c-4b8b-b457-9b679235537e",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection.\n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests  \n• Test your API in real-world scenarios  \n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53316609",
+    "_collection_link": "https://go.postman.co/collection/53316609-6c2fa72b-268c-4b8b-b457-9b679235537e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "LIBRARY MANAGEMENT SYSTEM",
+      "item": [
+        {
+          "name": "Author API",
+          "item": [
+            {
+              "name": "Create author",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/authors/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "authors",
+                    ""
+                  ]
+                },
+                "description": "Creates a new author in the library database\n\n- Requires name and bio"
+              },
+              "response": []
+            },
+            {
+              "name": "Get all authors",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/authors/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "authors",
+                    ""
+                  ]
+                },
+                "description": "Gets all authors in the library database"
+              },
+              "response": []
+            },
+            {
+              "name": "Get single author",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/authors/69cec6b4d501ab4dacc200ff/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "authors",
+                    "69cec6b4d501ab4dacc200ff",
+                    ""
+                  ]
+                },
+                "description": "Gets an author in the library database\n\n- Requires ID to be specified in the url"
+              },
+              "response": []
+            },
+            {
+              "name": "Update author",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/authors/69ceca7e3d10270ae6555555",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "authors",
+                    "69ceca7e3d10270ae6555555"
+                  ]
+                },
+                "description": "Updates details of an author in the library database\n\n- Requires ID to be specified in the url"
+              },
+              "response": []
+            },
+            {
+              "name": "Delete author",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/authors/69ceca7e3d10270ae6555555",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "authors",
+                    "69ceca7e3d10270ae6555555"
+                  ]
+                },
+                "description": "Deletes an author in the library database\n\n- Requires ID to be specified in the url"
+              },
+              "response": []
+            }
+          ],
+          "description": "Handles all author related operation including CRUD"
+        },
+        {
+          "name": "Student API",
+          "item": [
+            {
+              "name": "Create student",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/students/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "students",
+                    ""
+                  ]
+                },
+                "description": "Creates a new student in the library database\n\n- Requires name, email, and student ID\n    \n- Email and student ID must be unique"
+              },
+              "response": []
+            },
+            {
+              "name": "Get all students",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/students/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "students",
+                    ""
+                  ]
+                },
+                "description": "Gets all students in the library database"
+              },
+              "response": []
+            },
+            {
+              "name": "Get one student",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/students/69ced274725ce577a1f98dbf",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "students",
+                    "69ced274725ce577a1f98dbf"
+                  ]
+                },
+                "description": "Get a student in the library database\n\n- Requires ID to be specified in the url"
+              },
+              "response": []
+            }
+          ],
+          "description": "Handles all student related operation including creating and reading"
+        },
+        {
+          "name": "Library Attendant API",
+          "item": [
+            {
+              "name": "Create attendant",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/attendants/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "attendants",
+                    ""
+                  ]
+                },
+                "description": "Creates a new attendant in the library database\n\n- Requires name and straff ID\n    \n- Staff ID must be unique"
+              },
+              "response": []
+            },
+            {
+              "name": "Get all attendants",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/attendants/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "attendants",
+                    ""
+                  ]
+                },
+                "description": "Gets all attendants in the library database"
+              },
+              "response": []
+            }
+          ],
+          "description": "Handles all attendant related operation including creating and reading"
+        },
+        {
+          "name": "Book API",
+          "item": [
+            {
+              "name": "Create book",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/books/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "books",
+                    ""
+                  ]
+                },
+                "description": "Creates a new book in the library database\n\n- Requires title, isbn, and authors\n    \n- Isbn must be unique\n    \n- Authors must be an array of author IDs\n    \n- Authors must be valid IDs"
+              },
+              "response": []
+            },
+            {
+              "name": "Get all books",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/books/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "books",
+                    ""
+                  ]
+                },
+                "description": "Gets all books in the library database"
+              },
+              "response": []
+            },
+            {
+              "name": "Get one book",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/books/69ced67a9aed4c9375c2296c",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "books",
+                    "69ced67a9aed4c9375c2296c"
+                  ]
+                },
+                "description": "Get a book in the library database\n\n- Requires ID to be specified in the url"
+              },
+              "response": []
+            },
+            {
+              "name": "Update book",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/books/69ced67a9aed4c9375c2296c/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "books",
+                    "69ced67a9aed4c9375c2296c",
+                    ""
+                  ]
+                },
+                "description": "Update details of a book in the library database\n\n- Requires ID to be specified in the url"
+              },
+              "response": []
+            },
+            {
+              "name": "Delete book",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/books/69ced67a9aed4c9375c2296c",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "books",
+                    "69ced67a9aed4c9375c2296c"
+                  ]
+                },
+                "description": "Delete details of a book in the library database\n\n- Requires ID to be specified in the url"
+              },
+              "response": []
+            }
+          ],
+          "description": "Handles all book related operation including CRUD"
+        },
+        {
+          "name": "Borrow and Return",
+          "item": [
+            {
+              "name": "Borrow",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/books/69ced67a9aed4c9375c2296c/borrow",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "books",
+                    "69ced67a9aed4c9375c2296c",
+                    "borrow"
+                  ]
+                },
+                "description": "Borrows a book from the library database\n\n- Books must be available ( IN )\n    \n- Requires student ID and attendant ID\n    \n- Requires book ID to be specified in the url\n    \n- Updates book status to OUT"
+              },
+              "response": []
+            },
+            {
+              "name": "Return",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/books/69ced67a9aed4c9375c2296c/return",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "books",
+                    "69ced67a9aed4c9375c2296c",
+                    "return"
+                  ]
+                },
+                "description": "Returns a borrowed book to the library database\n\n- Book must be OUT\n    \n- Resets borrowedBy, issuedBy and returnDate to null"
+              },
+              "response": []
+            }
+          ],
+          "description": "Handles borrowing and returning of books in the library"
+        }
+      ]
+    }
+  ]
+}
